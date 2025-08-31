@@ -103,7 +103,8 @@
             overflow: hidden;
         }
 
-        .hero-img img {
+        .hero-img img,
+        .hero-img video {
             width: 100%;
             height: 300px;
             object-fit: cover;
@@ -148,19 +149,26 @@
         }
 
         .contact {
+            padding: 50px 20px;
+            background: #f9f9f9;
+        }
+
+        .contact-container {
             display: flex;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
             flex-wrap: wrap;
-            gap: 2rem;
-            margin-top: 2rem;
         }
 
         .contact form,
         .contact .info {
-            flex: 1 1 400px;
+            flex: 1;
+            min-width: 300px;
             background: #fff;
-            padding: 1.5rem;
-            border-radius: 1rem;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
         }
 
         form label {
@@ -190,6 +198,8 @@
             font-weight: 600;
             border: none;
             cursor: pointer;
+            background: #f59e0b;
+            color: white;
         }
 
         .footer {
@@ -234,13 +244,13 @@
             <a href="#contact" class="btn btn-secondary">Hubungi Kami</a>
         </div>
         <div class="hero-img">
-            <video autoplay loop muted playsinline
-                style="width:100%; height:300px; object-fit:cover; border-radius:1rem;">
-                <source src="Salara Go!!!.mp4" type="video/mp4">
-                <div class="caption">
-                    <div>Produk unggulan</div>
-                    <div><strong>Selai Salak — Best Seller</strong></div>
-                </div>
+            <video autoplay loop muted playsinline>
+                <source src="Salara-Go.mp4" type="video/mp4">
+            </video>
+            <div class="caption">
+                <div>Produk unggulan</div>
+                <div><strong>Selai Salak — Best Seller</strong></div>
+            </div>
         </div>
     </section>
 
@@ -252,52 +262,41 @@
                 src="https://www.canva.com/design/DAGxQQXmc3A/GaS79d8LjYFIiN_C2u3euw/view?embed"
                 allowfullscreen></iframe>
         </div>
-        <p style="text-align:center; margin-top:0.5rem;">
-            <a href="https://www.canva.com/design/DAGxQQXmc3A/GaS79d8LjYFIiN_C2u3euw/view?utm_content=DAGxQQXmc3A&utm_campaign=designshare&utm_medium=embeds&utm_source=link"
-                target="_blank" rel="noopener"></a>
-        </p>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="contact">
-        <form>
-            <section id="contact" style="padding: 50px 20px; background: #f9f9f9;">
-                <h2 style="text-align:center; margin-bottom: 30px;">Hubungi Kami</h2>
+        <h2 style="text-align:center; margin-bottom: 30px;">Hubungi Kami</h2>
+        <div class="contact-container">
 
-                <!-- Bungkus dengan container lebih lebar -->
-                <div style="display: flex; gap: 30px; max-width: 1200px; margin: 0 auto; flex-wrap: wrap;">
+            <!-- Formulir -->
+            <form action="https://formspree.io/f/mnnbvjpg" method="POST">
+                <label>Nama</label>
+                <input type="text" name="nama" required>
 
-                    <!-- Formulir -->
-                    <div
-                        style="flex: 1; min-width: 400px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
-                        <form action="https://formspree.io/f/mnnbvjpg" method="kirim">
-                            <label>Nama</label><br>
-                            <input type="text" name="nama" required style="width:90%; padding:10px; margin:10px 0;"><br>
+                <label>Email</label>
+                <input type="email" name="email" required>
 
-                            <label>Email</label><br>
-                            <input type="email" name="email" required
-                                style="width:90%; padding:10px; margin:10px 0;"><br>
+                <label>Pesan</label>
+                <textarea name="pesan" rows="5" required></textarea>
 
-                            <label>Pesan</label><br>
-                            <textarea name="pesan" rows="5" required
-                                style="width:90%; padding:10px; margin:10px 0;"></textarea><br>
+                <button type="submit">Kirim</button>
+            </form>
 
-                            <button type="submit"
-                                style="background:#f59e0b; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;">Kirim</button>
-                        </form>
-                    </div>
+            <!-- Info Kontak -->
+            <div class="info">
+                <h3>Informasi Kontak</h3>
+                <p><strong>Alamat:</strong><br> IGBS Darul Marhamah</p>
+                <p><strong>WhatsApp:</strong><br> +62 812-3456-7890</p>
+                <p><strong>Email :</strong><br> alyahasna2811@gmail.com</p>
+            </div>
+        </div>
+    </section>
 
-                    <!-- Info Kontak -->
-                    <div
-                        style="flex: 1; min-width: 400px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
-                        <h3>Informasi Kontak</h3>
-                        <p><strong>Alamat:</strong><br> IGBS Darul Marhamah</p>
-                        <p><strong>WhatsApp:</strong><br> +62 812-3456-7890</p>
-                        <p><strong>Email :</strong><br> alyahasna2811@gmail.com</p>
-
-                        <footer class="footer">
-
-                            © 2025 Salara Go!!! — Semua hak cipta dilindungi.
-                        </footer>
+    <!-- Footer -->
+    <footer class="footer">
+        © 2025 Salara Go!!! — Semua hak cipta dilindungi.
+    </footer>
 </body>
 
 </html>
